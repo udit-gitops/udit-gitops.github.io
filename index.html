@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Udit Navariya — Full-Stack Dev & AI Builder</title>
+<title>Udit Navariya</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230A0A0C'/%3E%3Ctext x='50' y='63' font-family='Arial, Helvetica, sans-serif' font-weight='800' font-size='42' fill='%23F5F0EB' text-anchor='middle'%3EUN%3C/text%3E%3C/svg%3E"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Barlow:wght@300;400;500;600;700;900&display=swap" rel="stylesheet"/>
@@ -71,7 +72,6 @@ nav.scrolled{
   box-shadow:0 10px 36px rgba(0,0,0,0.4);
 }
 .nav-logo{font-family:var(--font-display);font-size:1.7rem;letter-spacing:0.05em;color:var(--white);text-decoration:none;flex-shrink:0;}
-.nav-logo span{color:var(--red);}
 
 .nav-center{display:flex;align-items:center;gap:2px;}
 .nav-center a{font-family:var(--font-body);font-size:0.78rem;font-weight:500;letter-spacing:0.03em;color:rgba(217,210,200,0.65);text-decoration:none;padding:8px 15px;border-radius:100px;transition:color 0.2s,background 0.2s;white-space:nowrap;display:flex;align-items:center;gap:6px;}
@@ -96,7 +96,6 @@ nav.scrolled{
 .nav-burger.open .nav-burger-bars span:nth-child(2){opacity:0;}
 .nav-burger.open .nav-burger-bars span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg);}
 .nav-burger-label{font-family:var(--font-display);font-size:1.15rem;letter-spacing:0.05em;color:var(--white);}
-.nav-burger-label span{color:var(--red);}
 
 .nav-mobile-dropdown{
   position:fixed;top:78px;left:16px;z-index:999;
@@ -144,25 +143,18 @@ nav.scrolled{
   transition:opacity 0.5s ease,transform 0.5s ease;
   display:flex;align-items:center;gap:10px;
 }
-.hero-role-slide::before{content:'';display:inline-block;width:20px;height:1.5px;background:var(--red);flex-shrink:0;}
 .hero-role-slide.active{opacity:1;transform:translateY(0);}
 .hero-role-slide.leaving{opacity:0;transform:translateY(-16px);}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
 .hero-tagline{font-family:var(--font-serif);font-size:1.2rem;font-weight:300;font-style:italic;color:var(--off-white);line-height:1.75;max-width:480px;margin-bottom:3rem;border-left:2px solid var(--red);padding-left:1.2rem;}
 .hero-ctas{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-bottom:3rem;}
-.btn-primary-hero{font-family:var(--font-body);font-size:0.8rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--white);background:var(--red);border:none;padding:14px 32px;clip-path:polygon(10px 0%,100% 0%,calc(100% - 10px) 100%,0% 100%);text-decoration:none;cursor:none;transition:background 0.2s,transform 0.2s,box-shadow 0.2s;display:inline-block;}
+.btn-primary-hero{font-family:var(--font-body);font-size:0.8rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--white);background:var(--red);border:none;padding:15px 34px;border-radius:100px;text-decoration:none;cursor:none;transition:background 0.2s,transform 0.2s,box-shadow 0.2s;display:inline-block;}
 .btn-primary-hero:hover{background:#ff1f35;transform:translateY(-2px);box-shadow:0 8px 30px var(--red-glow);}
-.btn-outline-hero{font-family:var(--font-body);font-size:0.8rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--white);background:transparent;border:1.5px solid rgba(245,240,235,0.25);padding:13px 32px;clip-path:polygon(10px 0%,100% 0%,calc(100% - 10px) 100%,0% 100%);text-decoration:none;cursor:none;transition:border-color 0.2s,color 0.2s,transform 0.2s;display:inline-block;}
-.btn-outline-hero:hover{border-color:var(--red);color:var(--red);transform:translateY(-2px);}
+.btn-outline-hero{font-family:var(--font-body);font-size:0.8rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--white);background:transparent;border:1.5px solid rgba(245,240,235,0.25);padding:14px 34px;border-radius:100px;text-decoration:none;cursor:none;transition:border-color 0.2s,color 0.2s,transform 0.2s,background 0.2s;display:inline-block;}
+.btn-outline-hero:hover{border-color:var(--red);color:var(--red);background:rgba(232,25,44,0.06);transform:translateY(-2px);}
 .hero-socials{display:flex;gap:1.2rem;align-items:center;}
 .hero-socials a{font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.1em;color:var(--off-white);text-decoration:none;display:flex;align-items:center;gap:6px;transition:color 0.2s;cursor:none;}
 .hero-socials a:hover{color:var(--red);}
 .hero-socials .divider{width:1px;height:16px;background:var(--border);}
-
-.scroll-down{position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;z-index:5;}
-.scroll-down span{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(217,210,200,0.35);}
-.scroll-line{width:1px;height:48px;background:linear-gradient(180deg,rgba(232,25,44,0.6),transparent);animation:scroll-anim 1.8s ease-in-out infinite;}
-@keyframes scroll-anim{0%{transform:scaleY(0);transform-origin:top;opacity:1}50%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(1);transform-origin:bottom;opacity:0}}
 
 /* SECTIONS */
 section{position:relative;z-index:2;}
@@ -179,23 +171,18 @@ section{position:relative;z-index:2;}
 #about{padding:110px 5vw;background:linear-gradient(180deg,var(--black) 0%,var(--black-mid) 100%);}
 .about-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:6vw;align-items:center;max-width:1200px;margin:0 auto;}
 .about-img-wrap{position:relative;}
-.about-img-frame{position:relative;width:100%;aspect-ratio:3/4;max-height:520px;overflow:hidden;}
+.about-img-frame{position:relative;width:100%;aspect-ratio:3/4;max-height:520px;overflow:hidden;border-radius:70px;}
 .about-img-frame::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(232,25,44,0.15) 0%,transparent 50%,rgba(26,60,232,0.1) 100%);z-index:2;pointer-events:none;}
 .about-img-frame img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;filter:grayscale(20%) contrast(1.05);}
 .about-img-frame::after{content:'';position:absolute;top:-2px;right:-2px;width:60%;height:60%;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='%23E8192C' stroke-width='0.8'%3E%3Cline x1='0' y1='0' x2='200' y2='200'/%3E%3Cline x1='40' y1='0' x2='200' y2='160'/%3E%3Cline x1='80' y1='0' x2='200' y2='120'/%3E%3Cline x1='120' y1='0' x2='200' y2='80'/%3E%3Cline x1='0' y1='40' x2='160' y2='200'/%3E%3Cline x1='0' y1='80' x2='120' y2='200'/%3E%3Cellipse cx='0' cy='0' rx='80' ry='80'/%3E%3Cellipse cx='0' cy='0' rx='150' ry='150'/%3E%3C/svg%3E") no-repeat top right;background-size:contain;opacity:0.12;z-index:3;pointer-events:none;}
-.about-img-border{position:absolute;top:12px;left:12px;right:-12px;bottom:-12px;border:1.5px solid rgba(232,25,44,0.3);z-index:0;pointer-events:none;}
+.about-img-border{position:absolute;top:12px;left:12px;right:-12px;bottom:-12px;border:1.5px solid rgba(232,25,44,0.3);border-radius:70px;z-index:0;pointer-events:none;}
 .about-intro{font-family:var(--font-serif);font-size:1.45rem;font-weight:300;font-style:italic;color:var(--off-white);line-height:1.6;margin-bottom:1.6rem;}
 .about-intro strong{font-weight:600;font-style:normal;color:var(--white);}
 .about-body{font-size:1.02rem;font-weight:300;line-height:1.9;color:rgba(217,210,200,0.68);margin-bottom:2.2rem;}
 .about-body p+p{margin-top:1rem;}
 .about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:0;}
-.tag{font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.08em;padding:6px 14px;border:1px solid var(--border);color:var(--off-white);background:transparent;clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%);transition:border-color 0.2s,color 0.2s,background 0.2s;}
+.tag{font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.08em;padding:8px 16px;border:1px solid var(--border);color:var(--off-white);background:transparent;border-radius:100px;transition:border-color 0.2s,color 0.2s,background 0.2s;}
 .tag:hover{border-color:var(--red);color:var(--white);background:rgba(232,25,44,0.08);}
-.about-exp-row{display:flex;gap:2rem;}
-.about-exp-item{padding:1.2rem 1.5rem;border:1px solid var(--border);background:var(--black-card);clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);flex:1;}
-.about-exp-item .exp-org{font-family:var(--font-display);font-size:0.9rem;letter-spacing:0.08em;color:var(--red);margin-bottom:0.3rem;}
-.about-exp-item .exp-role{font-size:0.8rem;font-weight:500;color:var(--white);margin-bottom:0.2rem;}
-.about-exp-item .exp-date{font-family:var(--font-mono);font-size:0.65rem;color:rgba(217,210,200,0.45);}
 
 /* ==================== SKILLS — ICON TRAIN ==================== */
 #skills{padding:110px 5vw;background:var(--black-mid);overflow:hidden;}
@@ -239,16 +226,15 @@ section{position:relative;z-index:2;}
 /* ==================== PROJECTS ==================== */
 #projects{padding:110px 5vw;background:var(--black);}
 .projects-grid{max-width:1200px;margin:3.5rem auto 0;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch;}
-.proj-card{background:var(--black-card);border:1px solid var(--border);padding:2.4rem;position:relative;overflow:hidden;cursor:none;transition:border-color 0.3s,transform 0.3s,box-shadow 0.3s;display:flex;flex-direction:column;}
+.proj-card{background:var(--black-card);border:1px solid var(--border);border-radius:16px;padding:2.4rem;position:relative;overflow:hidden;cursor:none;transition:border-color 0.3s,transform 0.3s,box-shadow 0.3s;display:flex;flex-direction:column;}
 .proj-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--red),transparent);opacity:0;transition:opacity 0.3s;}
 .proj-card:hover{border-color:rgba(232,25,44,0.35);transform:translateY(-3px);box-shadow:0 12px 40px rgba(0,0,0,0.4),0 0 0 1px rgba(232,25,44,0.1);}
 .proj-card:hover::before{opacity:1;}
 .proj-card-web-corner{position:absolute;bottom:-10px;right:-10px;width:120px;height:120px;opacity:0.05;pointer-events:none;}
-.proj-tag{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--red);background:rgba(232,25,44,0.1);border:1px solid rgba(232,25,44,0.2);padding:5px 12px;display:inline-block;margin-bottom:1.3rem;}
 .proj-title{font-family:var(--font-display);font-size:2.2rem;letter-spacing:0.03em;color:var(--white);margin-bottom:1.1rem;line-height:1;}
 .proj-desc{font-size:0.98rem;font-weight:300;line-height:1.85;color:rgba(217,210,200,0.65);margin-bottom:1.8rem;flex:1;}
 .proj-stack{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:1.8rem;}
-.proj-chip{font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.06em;color:rgba(217,210,200,0.55);border:1px solid var(--border);padding:5px 11px;transition:color 0.2s,border-color 0.2s;}
+.proj-chip{font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.06em;color:rgba(217,210,200,0.55);border:1px solid var(--border);border-radius:6px;padding:5px 11px;transition:color 0.2s,border-color 0.2s;}
 .proj-card:hover .proj-chip{color:var(--off-white);border-color:rgba(217,210,200,0.2);}
 .proj-links{display:flex;gap:1rem;align-items:center;margin-top:auto;}
 .proj-link{font-family:var(--font-mono);font-size:0.78rem;letter-spacing:0.09em;text-transform:uppercase;text-decoration:none;color:var(--off-white);display:flex;align-items:center;gap:6px;transition:color 0.2s;cursor:none;}
@@ -278,10 +264,13 @@ section{position:relative;z-index:2;}
 
 /* ==================== EXPERIENCE ==================== */
 #experience{padding:110px 5vw;background:var(--black-mid);}
-.exp-timeline{max-width:820px;margin:3.5rem auto 0;position:relative;padding-left:2rem;}
-.exp-timeline::before{content:'';position:absolute;left:0;top:8px;bottom:0;width:1px;background:linear-gradient(180deg,var(--red),var(--blue),transparent);}
-.exp-item{position:relative;margin-bottom:3.8rem;padding-left:2.5rem;}
-.exp-item::before{content:'';position:absolute;left:-2rem;top:10px;width:8px;height:8px;background:var(--red);border-radius:50%;box-shadow:0 0 12px var(--red-glow);transform:translateX(-3.5px);}
+.exp-timeline{max-width:820px;margin:3.5rem auto 0;display:flex;flex-direction:column;gap:3rem;}
+.exp-item{position:relative;display:grid;grid-template-columns:auto 1fr;gap:1.8rem;align-items:start;}
+.exp-index{
+  font-family:var(--font-display);font-size:4.2rem;line-height:1;
+  color:transparent;-webkit-text-stroke:1.5px rgba(232,25,44,0.35);
+  flex-shrink:0;user-select:none;padding-top:0.2rem;
+}
 .exp-role-title{font-family:var(--font-display);font-size:clamp(1.5rem,3vw,1.9rem);letter-spacing:0.03em;color:var(--white);line-height:1.25;margin-bottom:0.6rem;}
 .exp-role-title .exp-at{color:rgba(217,210,200,0.4);font-family:var(--font-body);font-size:0.7em;margin:0 0.15em;position:relative;top:-0.08em;vertical-align:middle;}
 .exp-role-title .exp-company{color:var(--red);}
@@ -293,36 +282,17 @@ section{position:relative;z-index:2;}
 /* ==================== CONTACT ==================== */
 #contact{padding:110px 5vw 80px;background:var(--black);position:relative;overflow:hidden;}
 .contact-bg-web{position:absolute;bottom:-100px;left:-100px;width:500px;height:500px;opacity:0.04;z-index:0;pointer-events:none;}
-.contact-inner{max-width:1100px;margin:0 auto;position:relative;z-index:1;}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:3.5rem;align-items:start;}
-.contact-statement{font-family:var(--font-serif);font-size:1.4rem;font-weight:300;font-style:italic;color:var(--off-white);line-height:1.6;margin-bottom:2.5rem;}
-.contact-detail-list{list-style:none;display:flex;flex-direction:column;gap:1.2rem;}
-.contact-detail-list li{display:flex;align-items:center;gap:1rem;}
-.det-label{font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--red);min-width:56px;}
-.det-val{font-size:0.88rem;color:var(--off-white);text-decoration:none;transition:color 0.2s;cursor:none;}
-.det-val:hover{color:var(--white);}
-.contact-socials{display:flex;gap:12px;margin-top:2.5rem;flex-wrap:wrap;}
-.social-btn{font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--off-white);border:1px solid var(--border);padding:10px 20px;text-decoration:none;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);transition:border-color 0.2s,color 0.2s,background 0.2s;cursor:none;display:flex;align-items:center;gap:7px;}
-.social-btn:hover{border-color:var(--red);color:var(--white);background:rgba(232,25,44,0.08);}
-.social-btn svg{width:14px;height:14px;}
-.contact-form{display:flex;flex-direction:column;gap:1.2rem;}
-.form-field{display:flex;flex-direction:column;gap:6px;}
-.form-label{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(217,210,200,0.45);}
-.form-input,.form-textarea{background:var(--black-card);border:1px solid var(--border);color:var(--white);font-family:var(--font-body);font-size:0.9rem;font-weight:300;padding:14px 16px;outline:none;transition:border-color 0.2s,box-shadow 0.2s;width:100%;cursor:none;resize:none;}
-.form-input::placeholder,.form-textarea::placeholder{color:rgba(217,210,200,0.2);}
-.form-input:focus,.form-textarea:focus{border-color:rgba(232,25,44,0.5);box-shadow:0 0 0 3px rgba(232,25,44,0.06);}
-.form-textarea{min-height:130px;}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
-.btn-submit{font-family:var(--font-body);font-size:0.8rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--white);background:var(--red);border:none;padding:16px 36px;clip-path:polygon(10px 0%,100% 0%,calc(100% - 10px) 100%,0% 100%);cursor:none;transition:background 0.2s,transform 0.2s,box-shadow 0.2s;align-self:flex-start;}
-.btn-submit:hover{background:#ff1f35;transform:translateY(-2px);box-shadow:0 8px 30px var(--red-glow);}
-.btn-submit.sent{background:#1a6b2e;pointer-events:none;}
+.contact-inner{max-width:900px;margin:0 auto;position:relative;z-index:1;}
+.contact-statement{font-family:var(--font-serif);font-size:1.6rem;font-weight:300;font-style:italic;color:var(--off-white);line-height:1.7;letter-spacing:0.01em;max-width:620px;margin:1.8rem auto 3.2rem;text-align:center;}
+.contact-links-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.social-btn{font-family:var(--font-mono);font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--off-white);border:1px solid var(--border);background:var(--black-card);padding:15px 30px;text-decoration:none;border-radius:100px;transition:border-color 0.3s,color 0.3s,background 0.3s,transform 0.3s,box-shadow 0.3s;cursor:none;display:flex;align-items:center;gap:10px;}
+.social-btn:hover{border-color:var(--red);color:var(--white);background:rgba(232,25,44,0.1);transform:translateY(-4px);box-shadow:0 12px 30px var(--red-glow);}
+.social-btn svg{width:15px;height:15px;transition:transform 0.4s cubic-bezier(0.34,1.56,0.64,1);}
+.social-btn:hover svg{transform:scale(1.2) rotate(-10deg);}
 
 footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2;}
 .footer-left{font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.08em;color:rgba(217,210,200,0.3);}
 .footer-right{font-family:var(--font-display);font-size:1.2rem;letter-spacing:0.1em;color:rgba(217,210,200,0.15);}
-
-.toast{position:fixed;bottom:2rem;right:2rem;background:var(--black-card);border:1px solid rgba(232,25,44,0.35);color:var(--white);font-family:var(--font-mono);font-size:0.75rem;letter-spacing:0.08em;padding:14px 22px;z-index:5000;transform:translateY(60px);opacity:0;transition:transform 0.35s,opacity 0.35s;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);}
-.toast.show{transform:translateY(0);opacity:1;}
 
 @media(max-width:900px){
   #hero{padding-top:100px;text-align:center;justify-content:center;}
@@ -333,7 +303,6 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
   .about-grid{grid-template-columns:1fr;}
   .about-img-wrap{max-width:320px;margin:0 auto;}
   .projects-grid{grid-template-columns:1fr;}
-  .contact-grid{grid-template-columns:1fr;}
   nav{padding:0 4vw;height:64px;}
   nav.scrolled{padding:0 4vw;}
   .nav-center{display:none;}
@@ -341,6 +310,8 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
   .nav-burger{display:flex;}
   .skill-car{padding:13px 20px;}
   .skill-car span{font-size:0.8rem;}
+  .exp-item{grid-template-columns:1fr;text-align:left;}
+  .exp-index{font-size:2.6rem;}
 }
 @media(min-width:901px){
   .nav-burger{display:none;}
@@ -352,12 +323,11 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
 
 <div id="cursor"></div>
 <div id="cursor-trail"></div>
-<div class="toast" id="toast"></div>
 
 <!-- ==================== NAVBAR ==================== -->
 <div class="nav-outer" id="nav-outer">
 <nav id="navbar">
-  <a href="#hero" class="nav-logo">UN<span>.</span></a>
+  <a href="#hero" class="nav-logo">UN</a>
   <div class="nav-center">
     <a href="#hero" class="active">Home</a>
     <a href="#about">About</a>
@@ -368,7 +338,7 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
   </div>
   <button class="nav-burger" id="nav-burger" aria-label="Menu">
     <span class="nav-burger-bars"><span></span><span></span><span></span></span>
-    <span class="nav-burger-label">UN<span>.</span></span>
+    <span class="nav-burger-label">UN</span>
   </button>
   <a href="https://drive.google.com/file/d/1i4hQK9IPTApgW1zpgikiMNK6FcfuuObU/view?usp=drive_link" target="_blank" class="nav-resume" id="resume-btn">Resume</a>
 </nav>
@@ -398,9 +368,7 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
 <!-- ==================== HERO ==================== -->
 <section id="hero">
   <div class="hero-video-wrap">
-    <video class="hero-video" autoplay muted loop playsinline>
-      <source src="video.mp4" type="video/mp4">
-    </video>
+    <img class="hero-video" src="tudu.jpg" alt=""/>
     <div class="hero-video-overlay"></div>
   </div>
   <div class="hero-bg"></div>
@@ -428,10 +396,9 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
     <p class="hero-tagline">Driven by curiosity, powered by code.</p>
     <div class="hero-ctas">
       <a href="#projects" class="btn-primary-hero">View Projects</a>
-      <a href="#contact" class="btn-outline-hero">Contact Me</a>
+      <a href="#contact" class="btn-outline-hero">Connect 🔗</a>
     </div>
   </div>
-
 
 </section>
 
@@ -497,7 +464,6 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
     <div class="projects-grid">
       <div class="proj-card fade-up delay-1">
         <svg class="proj-card-web-corner" viewBox="0 0 200 200" fill="none"><g stroke="#E8192C" stroke-width="0.8"><line x1="0" y1="0" x2="200" y2="200"/><line x1="40" y1="0" x2="200" y2="160"/><line x1="80" y1="0" x2="200" y2="120"/><line x1="0" y1="40" x2="160" y2="200"/><path d="M0,0 Q100,100 200,200" fill="none"/></g></svg>
-        <div class="proj-tag">Featured — AI / Security</div>
         <h3 class="proj-title">Privacy Redactor</h3>
         <p class="proj-desc">A tool that automatically finds and redacts personal information — names, phone numbers, Aadhaar, PAN, bank details — from text, PDFs, Word docs, and even scanned images before that data ever reaches an LLM. It runs Microsoft Presidio alongside custom recognizers I built for Indian identifiers, then uses Groq's LLaMA 3.1 as a contextual layer to catch what pure pattern-matching misses. Full-stack, Dockerized, and deployed live on Railway.</p>
         <div class="proj-stack">
@@ -515,7 +481,6 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
 
       <div class="proj-card fade-up delay-2">
         <svg class="proj-card-web-corner" viewBox="0 0 200 200" fill="none"><g stroke="#E8192C" stroke-width="0.8"><line x1="200" y1="200" x2="0" y2="0"/><line x1="200" y1="160" x2="40" y2="0"/><path d="M200,200 Q100,100 0,0" fill="none"/></g></svg>
-        <div class="proj-tag">AI / Full-Stack</div>
         <h3 class="proj-title">ScreenedAI</h3>
         <p class="proj-desc">An ATS resume analyzer that goes beyond keyword matching. Upload a resume and a job description, and it scores ATS compatibility, pulls out matching and missing keywords, and uses LLaMA 3.3 70B to generate specific suggestions on what to fix. Built the whole pipeline myself — PDF and DOCX parsing, scoring logic, and a clean dark-mode frontend.</p>
         <div class="proj-stack">
@@ -536,7 +501,6 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
       <div class="projects-grid" style="margin-top:16px;">
         <div class="proj-card fade-up">
           <svg class="proj-card-web-corner" viewBox="0 0 200 200" fill="none"><g stroke="#E8192C" stroke-width="0.8"><line x1="200" y1="200" x2="0" y2="0"/><line x1="200" y1="160" x2="40" y2="0"/><path d="M200,200 Q100,100 0,0" fill="none"/></g></svg>
-          <div class="proj-tag">Internship — Security</div>
           <h3 class="proj-title">File Encryption Platform</h3>
           <p class="proj-desc">Secure file encryption desktop app built at DRDO. AES-256 with PBKDF2 key derivation and per-file random salt — tamper-resistant, authenticated file handling with a clean Tkinter GUI.</p>
           <div class="proj-stack">
@@ -553,7 +517,6 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
 
         <div class="proj-card fade-up">
           <svg class="proj-card-web-corner" viewBox="0 0 200 200" fill="none"><g stroke="#1A3CE8" stroke-width="0.8"><line x1="200" y1="200" x2="0" y2="0"/><line x1="200" y1="140" x2="60" y2="0"/><path d="M200,200 Q120,80 0,0" fill="none"/></g></svg>
-          <div class="proj-tag">NLP / ATS</div>
           <h3 class="proj-title">Resume Analyzer</h3>
           <p class="proj-desc">An earlier resume analyzer built around classic NLP — extracts text from a PDF resume, cleans and tokenizes it with spaCy and NLTK, then generates an ATS score based on keyword coverage against a job description, with suggestions on where to improve. Wrapped in a simple Streamlit interface.</p>
           <div class="proj-stack">
@@ -588,28 +551,37 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
     </div>
     <div class="exp-timeline fade-up delay-2">
       <div class="exp-item">
-        <div class="exp-role-title">Enterprise Technology Intern <span class="exp-at">@</span><span class="exp-company">DCM Shriram Ltd.</span></div>
-        <div class="exp-date-badge">Jun 2026 — Jul 2026</div>
-        <ul class="exp-bullets">
-          <li>Completed industrial training in the Information Technology department at DCM Shriram, gaining practical exposure to enterprise IT infrastructure, network management, and IT support operations.</li>
-          <li>Developed an understanding of how information technology supports business processes, operational efficiency, and digital transformation within a large-scale manufacturing organization.</li>
-        </ul>
+        <div class="exp-index">03</div>
+        <div>
+          <div class="exp-role-title">Enterprise Technology Intern <span class="exp-at">@</span><span class="exp-company">DCM Shriram Ltd.</span></div>
+          <div class="exp-date-badge">Jun 2026 — Jul 2026</div>
+          <ul class="exp-bullets">
+            <li>Completed industrial training in the Information Technology department at DCM Shriram, gaining practical exposure to enterprise IT infrastructure, network management, and IT support operations.</li>
+            <li>Developed an understanding of how information technology supports business processes, operational efficiency, and digital transformation within a large-scale manufacturing organization.</li>
+          </ul>
+        </div>
       </div>
       <div class="exp-item">
-        <div class="exp-role-title">Technical Intern <span class="exp-at">@</span><span class="exp-company">DRDO — Defence Laboratory Jodhpur</span></div>
-        <div class="exp-date-badge">Jun 2025 — Jul 2025</div>
-        <ul class="exp-bullets">
-          <li>Designed and developed a secure file encryption desktop application in Python using AES-256 with PBKDF2-based key derivation and per-file random salt generation.</li>
-          <li>Built a complete GUI using Tkinter + ttkbootstrap — independently handled system design, implementation, testing, and documentation.</li>
-        </ul>
+        <div class="exp-index">02</div>
+        <div>
+          <div class="exp-role-title">Technical Intern <span class="exp-at">@</span><span class="exp-company">DRDO — Defence Laboratory Jodhpur</span></div>
+          <div class="exp-date-badge">Jun 2025 — Jul 2025</div>
+          <ul class="exp-bullets">
+            <li>Designed and developed a secure file encryption desktop application in Python using AES-256 with PBKDF2-based key derivation and per-file random salt generation.</li>
+            <li>Built a complete GUI using Tkinter + ttkbootstrap — independently handled system design, implementation, testing, and documentation.</li>
+          </ul>
+        </div>
       </div>
       <div class="exp-item">
-        <div class="exp-role-title">Embedded Systems & Robotics Trainee <span class="exp-at">@</span><span class="exp-company">MBM University</span></div>
-        <div class="exp-date-badge">Jun 2024 — Jul 2024</div>
-        <ul class="exp-bullets">
-          <li>Designed and optimized a robotic control system, achieving a 12% measurable performance improvement.</li>
-          <li>Coordinated testing and validation cycles, contributing to a 15% reduction in system failures.</li>
-        </ul>
+        <div class="exp-index">01</div>
+        <div>
+          <div class="exp-role-title">Embedded Systems & Robotics Trainee <span class="exp-at">@</span><span class="exp-company">MBM University</span></div>
+          <div class="exp-date-badge">Jun 2024 — Jul 2024</div>
+          <ul class="exp-bullets">
+            <li>Designed and optimized a robotic control system, achieving a 12% measurable performance improvement.</li>
+            <li>Coordinated testing and validation cycles, contributing to a 15% reduction in system failures.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
@@ -622,44 +594,28 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;align-
     <div class="fade-up">
       <div class="section-label">Contact</div>
       <h2 class="section-title">Let's Build<br/>Something</h2>
+      <p class="contact-statement">Whether it's an internship, a collab, or just to talk code — I'm always open to a good conversation.</p>
     </div>
-    <div class="contact-grid">
-      <div class="contact-left fade-up delay-1">
-        <p class="contact-statement">Whether it's an internship, a collab, or just to talk code — I'm always open to a good conversation.</p>
-        <ul class="contact-detail-list">
-          <li><span class="det-label">Email</span><a href="mailto:uditnavariya2005@gmail.com" class="det-val">uditnavariya2005@gmail.com</a></li>
-          <li><span class="det-label">Phone</span><a href="tel:+917976434666" class="det-val">+91 79764 34666</a></li>
-          <li><span class="det-label">Based in</span><span class="det-val">Jodhpur, Rajasthan, India</span></li>
-        </ul>
-        <div class="contact-socials">
-          <a href="https://github.com/udit-gitops" target="_blank" class="social-btn">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-            GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/udit-navariya/" target="_blank" class="social-btn">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            LinkedIn
-          </a>
-        </div>
-      </div>
-      <div class="fade-up delay-2">
-        <div class="contact-form">
-          <div class="form-row">
-            <div class="form-field"><label class="form-label">Name</label><input type="text" class="form-input" id="cf-name" placeholder="Your name"/></div>
-            <div class="form-field"><label class="form-label">Email</label><input type="email" class="form-input" id="cf-email" placeholder="your@email.com"/></div>
-          </div>
-          <div class="form-field"><label class="form-label">Subject</label><input type="text" class="form-input" id="cf-subject" placeholder="Internship / Collab / Just saying hi"/></div>
-          <div class="form-field"><label class="form-label">Message</label><textarea class="form-textarea" id="cf-message" placeholder="What's on your mind?"></textarea></div>
-          <button class="btn-submit" id="cf-submit">Send Message</button>
-        </div>
-      </div>
+    <div class="contact-links-row fade-up delay-1">
+      <a href="mailto:uditnavariya2005@gmail.com" class="social-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Email
+      </a>
+      <a href="https://github.com/udit-gitops" target="_blank" class="social-btn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/udit-navariya/" target="_blank" class="social-btn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+      </a>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="footer-left">&copy; 2026 Udit Navariya</div>
-  <div class="footer-right">UN.</div>
+  <div class="footer-right">UN</div>
 </footer>
 
 <script>
@@ -816,26 +772,6 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',
   fillTrack('train-1');
   fillTrack('train-2');
 })();
-
-// CONTACT FORM
-document.getElementById('cf-submit').addEventListener('click',function(){
-  const name=document.getElementById('cf-name').value.trim();
-  const email=document.getElementById('cf-email').value.trim();
-  const msg=document.getElementById('cf-message').value.trim();
-  if(!name||!email||!msg){showToast('Fill in all required fields first.');return;}
-  this.textContent='Sending...';this.style.opacity='0.7';
-  const sub=document.getElementById('cf-subject').value||'Portfolio Contact';
-  const body=`Name: ${name}\nEmail: ${email}\n\n${msg}`;
-  setTimeout(()=>{
-    window.location.href=`mailto:uditnavariya2005@gmail.com?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}`;
-    this.textContent='Sent';this.classList.add('sent');showToast('Opening your mail client...');
-  },800);
-});
-
-function showToast(msg){
-  const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');
-  setTimeout(()=>t.classList.remove('show'),3500);
-}
 </script>
 </body>
 </html>
